@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+/*
+ * Apple-style design tokens strictly following TDVien05/portfolio-skill.
+ * Harmonized obsidian-sapphire dark (#04070d), cool silver-alabaster light (#f3f6fb),
+ * and pure white (#ffffff) surfaces anchored to Apple Blue (#0071e3 / #2997ff) -> Teal (#2fc5e0).
+ */
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter Variable",
+    "Inter", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter Variable", "Inter",
+    "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+
+  --color-accent-50: #f0f7ff;
+  --color-accent-100: #e1efff;
+  --color-accent-200: #c2ddfd;
+  --color-accent-300: #8fc2fa;
+  --color-accent-400: #52a2f6;
+  --color-accent-500: #2997ff;
+  --color-accent-600: #0077ed;
+  --color-accent-700: #0071e3;
+  --color-accent-800: #0066cc;
+  --color-accent-900: #004f9e;
+  --color-accent-950: #003570;
+
+  --color-gray-50: #f8fafd;
+  --color-gray-100: #f3f6fb;
+  --color-gray-200: #e4e9f2;
+  --color-gray-300: #cfd6e3;
+  --color-gray-400: #a8b2c4;
+  --color-gray-500: #7f8899;
+  --color-gray-600: #5f6675;
+  --color-gray-700: #464c59;
+  --color-gray-800: #29303d;
+  --color-gray-900: #161b26;
+  --color-gray-950: #0b101b;
+
+  --color-surface: #ffffff;
+  --color-glass: rgb(255 255 255 / 0.8);
+  --color-hairline: rgb(15 23 42 / 0.08);
+  --color-fill: rgb(100 116 139 / 0.12);
+
+  /* Semantic colors, overridden per data-theme below. Default = light. */
+  --color-bg: var(--color-gray-100);
+  --color-bg-elevated: #ffffff;
+  --color-fg: #1d1d1f;
+  --color-fg-muted: #5f6675;
+  --color-line: rgb(15 23 42 / 0.08);
+  --color-accent: var(--color-accent-700);
+  --color-accent-text: var(--color-accent-800);
+
+  --shadow-apple: 0 1px 2px rgb(10 18 35 / 0.04), 0 10px 30px rgb(10 18 35 / 0.06);
+  --shadow-apple-lg: 0 4px 12px rgb(10 18 35 / 0.06), 0 28px 64px rgb(10 18 35 / 0.14);
+  --ease-apple: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+[data-theme="light"] {
+  --color-bg: #f3f6fb;
+  --color-bg-elevated: #ffffff;
+  --color-fg: #1d1d1f;
+  --color-fg-muted: #5f6675;
+  --color-line: rgb(15 23 42 / 0.08);
+  --color-accent-text: var(--color-accent-800);
+}
+
+[data-theme="white"] {
+  --color-bg: #ffffff;
+  --color-bg-elevated: #f3f6fb;
+  --color-fg: #1d1d1f;
+  --color-fg-muted: #5f6675;
+  --color-line: rgb(15 23 42 / 0.08);
+  --color-accent-text: var(--color-accent-800);
+}
+
+[data-theme="dark"] {
+  --color-bg: #04070d;
+  --color-bg-elevated: #0e1420;
+  --color-fg: #f5f7fb;
+  --color-fg-muted: #8b95a8;
+  --color-line: rgb(255 255 255 / 0.1);
+  --color-accent-text: var(--color-accent-500);
+}
+
+[data-theme] {
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+}
+
+@layer base {
+  html {
+    background: #04070d;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    letter-spacing: -0.01em;
+    color: #1d1d1f;
+    background: #04070d;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.022em;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-accent-700) 28%, transparent);
+  }
+
+  :focus-visible {
+    outline: 3px solid color-mix(in srgb, var(--color-accent-700) 45%, transparent);
+    outline-offset: 2px;
+  }
+
+  [data-theme="dark"] :focus-visible {
+    outline-color: color-mix(in srgb, var(--color-accent-500) 60%, transparent);
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-fill) transparent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility shell {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 5rem);
+}
+
+@utility hairline {
+  border-color: var(--color-line);
+}
+
+@utility fine-only {
+  display: none;
+
+  @media (hover: hover) and (pointer: fine) {
+    display: block;
+  }
+}
+
+@utility surface {
+  border-radius: 1.75rem;
+  border: 1px solid var(--color-hairline);
+  background-color: #ffffff;
+  box-shadow: var(--shadow-apple);
+}
+
+@utility glass {
+  background-color: var(--color-glass);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+}
+
+@utility glass-nav-dark {
+  background-color: rgb(6 10 18 / 0.78);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+  backdrop-filter: saturate(180%) blur(22px);
+}
+
+@utility glass-nav-light {
+  background-color: rgb(255 255 255 / 0.84);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+  backdrop-filter: saturate(180%) blur(22px);
+}
+
+@utility section-glow-top {
+  background-image: radial-gradient(ellipse 65% 320px at 50% 0%, rgb(0 113 227 / 0.055), transparent 75%);
+}
+
+@utility perspective-stage {
+  perspective: 1100px;
+  transform-style: preserve-3d;
+}
+
+@utility text-hero {
+  background: linear-gradient(180deg, #ffffff 0%, #f5f7fb 48%, #9aa4b6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient {
+  background: linear-gradient(90deg, #2997ff 0%, #2fc5e0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility hero-grid {
+  background-image:
+    linear-gradient(to right, rgb(148 163 184 / 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(148 163 184 / 0.065) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse 72% 62% at 50% 35%, #000 30%, transparent 100%);
+  mask-image: radial-gradient(ellipse 72% 62% at 50% 35%, #000 30%, transparent 100%);
+}
+
+@keyframes orbit-halo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.orbit-halo {
+  background: conic-gradient(
+    from 0deg,
+    rgb(41 151 255 / 0.55),
+    rgb(47 197 224 / 0.25) 35%,
+    transparent 60%,
+    rgb(0 113 227 / 0.45) 85%,
+    rgb(41 151 255 / 0.55)
+  );
+  animation: orbit-halo-spin 18s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-halo {
+    animation: none;
+  }
+}
+
+svg.lucide {
+  stroke-width: 1.75;
+}

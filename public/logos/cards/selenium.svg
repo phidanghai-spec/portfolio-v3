@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg-selenium" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10192b"/>
+      <stop offset="100%" stop-color="#060a12"/>
+    </linearGradient>
+    <radialGradient id="gl-selenium" cx="50%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#2fc5e0" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#060a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-selenium" x1="0" y1="0" x2="0" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.28)"/>
+      <stop offset="50%" stop-color="rgba(41,151,255,0.16)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.06)"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg-selenium)"/>
+  <rect width="256" height="256" rx="56" fill="url(#gl-selenium)"/>
+  <rect x="3" y="3" width="250" height="250" rx="53" stroke="url(#rim-selenium)" stroke-width="2"/>
+  <rect x="82" y="68" width="92" height="76" rx="16" fill="rgba(47,197,224,0.12)" stroke="#2fc5e0" stroke-width="3.5"/><path d="M104 108l16 16 32-34" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="206" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.3" fill="#e5edf7">Selenium</text>
+</svg>

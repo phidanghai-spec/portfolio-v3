@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg-mysql" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10192b"/>
+      <stop offset="100%" stop-color="#060a12"/>
+    </linearGradient>
+    <radialGradient id="gl-mysql" cx="50%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#2997ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#060a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-mysql" x1="0" y1="0" x2="0" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.28)"/>
+      <stop offset="50%" stop-color="rgba(41,151,255,0.16)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.06)"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg-mysql)"/>
+  <rect width="256" height="256" rx="56" fill="url(#gl-mysql)"/>
+  <rect x="3" y="3" width="250" height="250" rx="53" stroke="url(#rim-mysql)" stroke-width="2"/>
+  <ellipse cx="128" cy="76" rx="42" ry="14" fill="rgba(41,151,255,0.18)" stroke="#2997ff" stroke-width="3.5"/><path d="M86 76v56c0 8 19 14 42 14s42-6 42-14V76" stroke="#2997ff" stroke-width="3.5"/><path d="M86 104c0 8 19 14 42 14s42-6 42-14" stroke="#7cc4ff" stroke-width="3"/>
+  <text x="128" y="206" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.3" fill="#e5edf7">MySQL 8</text>
+</svg>

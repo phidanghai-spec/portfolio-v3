@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg-python" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10192b"/>
+      <stop offset="100%" stop-color="#060a12"/>
+    </linearGradient>
+    <radialGradient id="gl-python" cx="50%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#2997ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#060a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-python" x1="0" y1="0" x2="0" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.28)"/>
+      <stop offset="50%" stop-color="rgba(41,151,255,0.16)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.06)"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg-python)"/>
+  <rect width="256" height="256" rx="56" fill="url(#gl-python)"/>
+  <rect x="3" y="3" width="250" height="250" rx="53" stroke="url(#rim-python)" stroke-width="2"/>
+  <path d="M126 62c-22 0-20 10-20 10v12h22v4H96s-16-2-16 20 14 20 14 20h9v-10s0-12 12-12h22s11 0 11-11V73s2-11-18-11z" fill="rgba(41,151,255,0.2)" stroke="#2997ff" stroke-width="3.2"/><path d="M130 150c22 0 20-10 20-10v-12h-22v-4h32s16 2 16-20-14-20-14-20h-9v10s0 12-12 12h-22s-11 0-11 11v22s-2 11 18 11z" fill="rgba(47,197,224,0.18)" stroke="#2fc5e0" stroke-width="3.2"/><circle cx="116" cy="74" r="3.5" fill="#ffffff"/><circle cx="140" cy="138" r="3.5" fill="#ffffff"/>
+  <text x="128" y="206" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, Segoe UI, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.3" fill="#e5edf7">Python</text>
+</svg>
